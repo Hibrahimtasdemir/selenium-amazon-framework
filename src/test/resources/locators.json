@@ -1,0 +1,10 @@
+{
+  "home.searchBox": {"by": "id", "value": "twotabsearchtextbox"},
+  "home.searchButton": {"by": "id", "value": "nav-search-submit-button"},
+  "results.minPrice": {"by": "id", "value": "low-price"},
+  "results.maxPrice": {"by": "id", "value": "high-price"},
+  "results.firstProduct": {"by": "css", "value": "div.s-main-slot div[data-component-type='s-search-result'] h2 a"},
+  "product.addToCart": {"by": "id", "value": "add-to-cart-button"},
+  "cart.viewCart": {"by": "id", "value": "sw-gtc"},
+  "cart.subtotal": {"by": "id", "value": "sc-subtotal-amount-buybox"}
+}
